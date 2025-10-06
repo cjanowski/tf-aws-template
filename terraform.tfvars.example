@@ -1,0 +1,25 @@
+# AWS Configuration
+aws_region   = "us-east-1"
+project_name = "myproject"
+environment  = "dev"
+
+# Network Configuration
+vpc_cidr             = "10.0.0.0/16"
+public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs = ["10.0.11.0/24", "10.0.12.0/24"]
+
+# EC2 Configuration
+key_pair_name = "my-key-pair"  # Set your existing EC2 key pair name
+
+# Instance Counts (adjust based on your CPU/Memory needs)
+web_small_count  = 1  # t3.micro:  2 vCPU, 1GB RAM
+web_medium_count = 1  # t3.small:  2 vCPU, 2GB RAM
+web_large_count  = 0  # t3.medium: 2 vCPU, 4GB RAM
+
+# RDS Configuration
+db_instance_class    = "db.t3.micro"  # 2 vCPU, 1GB RAM
+db_allocated_storage = 20
+db_name              = "mydb"
+db_username          = "admin"
+db_password          = "ChangeMe123!"  # Change this to a secure password
+
